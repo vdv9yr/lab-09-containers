@@ -1,7 +1,7 @@
 FROM python:3.13-slim
 
 LABEL org.opencontainers.image.title="book-analysis" \
-      org.opencontainers.image.description="Lab 09: package the Lab 07 book analysis as a container image" \
+      org.opencontainers.image.description="[changed] Lab 09: package the Lab 07 book analysis as a container image" \
       org.opencontainers.image.source="https://github.com/vdv9yr/lab-09-containers"
 
 COPY --from=ghcr.io/astral-sh/uv:0.12.18 /uv /bin/uv
