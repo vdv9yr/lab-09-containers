@@ -20,3 +20,6 @@ __pycache__/
 
 # Downloaded books (they live in S3)
 pg*.txt
+
+# Generated analysis results and reports
+results/
